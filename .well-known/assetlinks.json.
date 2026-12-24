@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.sumeetsharmacmaug26.bloom",
+    "sha256_cert_fingerprints": ["94:BD:AE:D9:DE:AD:C9:E3:67:5B:5A:76:81:D6:AD:15:04:CD:52:8E:6A:F2:33:EA:7C:3F:0B:28:A9:0A:DE:42"]
+  }
+}]
